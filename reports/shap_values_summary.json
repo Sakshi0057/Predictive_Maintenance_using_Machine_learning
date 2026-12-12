@@ -1,0 +1,134 @@
+{
+  "explainer_type": "PermutationExplainer",
+  "base_value": 0.0651,
+  "global_importance": [
+    {
+      "feature": "Torque [Nm]",
+      "mean_abs_shap": 0.04865
+    },
+    {
+      "feature": "Air temperature [K]",
+      "mean_abs_shap": 0.04141
+    },
+    {
+      "feature": "Tool wear [min]",
+      "mean_abs_shap": 0.03647
+    },
+    {
+      "feature": "Rotational speed [rpm]",
+      "mean_abs_shap": 0.03177
+    },
+    {
+      "feature": "Process temperature [K]",
+      "mean_abs_shap": 0.0192
+    },
+    {
+      "feature": "Type_M",
+      "mean_abs_shap": 0.00374
+    },
+    {
+      "feature": "Type_H",
+      "mean_abs_shap": 0.00368
+    },
+    {
+      "feature": "Type_L",
+      "mean_abs_shap": 0.00367
+    }
+  ],
+  "local_examples": {
+    "high_risk_failure_case": {
+      "inputs": {
+        "Type": "L",
+        "Air temperature [K]": 298.9,
+        "Process temperature [K]": 310.2,
+        "Rotational speed [rpm]": 2737,
+        "Torque [Nm]": 8.8,
+        "Tool wear [min]": 142
+      },
+      "actual_label": 1,
+      "predicted_probability": 0.9981,
+      "base_value": 0.0651,
+      "contributions": [
+        {
+          "feature": "Torque [Nm]",
+          "shap_value": 0.8337
+        },
+        {
+          "feature": "Rotational speed [rpm]",
+          "shap_value": 0.062
+        },
+        {
+          "feature": "Process temperature [K]",
+          "shap_value": 0.0307
+        },
+        {
+          "feature": "Type_H",
+          "shap_value": 0.0103
+        },
+        {
+          "feature": "Type_L",
+          "shap_value": 0.0061
+        },
+        {
+          "feature": "Air temperature [K]",
+          "shap_value": -0.0049
+        },
+        {
+          "feature": "Tool wear [min]",
+          "shap_value": -0.0041
+        },
+        {
+          "feature": "Type_M",
+          "shap_value": -0.0007
+        }
+      ]
+    },
+    "low_risk_normal_case": {
+      "inputs": {
+        "Type": "L",
+        "Air temperature [K]": 302.5,
+        "Process temperature [K]": 312.1,
+        "Rotational speed [rpm]": 1534,
+        "Torque [Nm]": 38.6,
+        "Tool wear [min]": 3
+      },
+      "actual_label": 0,
+      "predicted_probability": 0.0002,
+      "base_value": 0.0651,
+      "contributions": [
+        {
+          "feature": "Air temperature [K]",
+          "shap_value": 0.0481
+        },
+        {
+          "feature": "Rotational speed [rpm]",
+          "shap_value": -0.0382
+        },
+        {
+          "feature": "Process temperature [K]",
+          "shap_value": -0.03
+        },
+        {
+          "feature": "Torque [Nm]",
+          "shap_value": -0.0293
+        },
+        {
+          "feature": "Tool wear [min]",
+          "shap_value": -0.0164
+        },
+        {
+          "feature": "Type_L",
+          "shap_value": 0.0013
+        },
+        {
+          "feature": "Type_M",
+          "shap_value": -0.0004
+        },
+        {
+          "feature": "Type_H",
+          "shap_value": 0.0001
+        }
+      ]
+    }
+  }
+}

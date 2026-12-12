@@ -1,0 +1,4 @@
+-r requirements.txt
+seaborn==0.13.2
+pytest==8.4.2
+ipykernel==6.30.1

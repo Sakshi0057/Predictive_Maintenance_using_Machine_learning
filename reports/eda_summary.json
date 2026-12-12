@@ -1,0 +1,105 @@
+{
+  "total_records": 10000,
+  "total_columns": 14,
+  "missing_values_total": 0,
+  "duplicate_rows": 0,
+  "normal_count": 9661,
+  "failure_count": 339,
+  "failure_rate": 0.0339,
+  "imbalance_ratio": 28.5,
+  "type_breakdown": [
+    {
+      "Type": "H",
+      "total": 1003,
+      "failures": 21,
+      "failure_rate": 0.020937188434695914
+    },
+    {
+      "Type": "L",
+      "total": 6000,
+      "failures": 235,
+      "failure_rate": 0.03916666666666667
+    },
+    {
+      "Type": "M",
+      "total": 2997,
+      "failures": 83,
+      "failure_rate": 0.02769436102769436
+    }
+  ],
+  "failure_modes_counts": {
+    "TWF": 46,
+    "HDF": 115,
+    "PWF": 95,
+    "OSF": 98,
+    "RNF": 19
+  },
+  "numeric_summary": {
+    "Air temperature [K]": {
+      "count": 10000.0,
+      "mean": 300.005,
+      "std": 2.0,
+      "min": 295.3,
+      "25%": 298.3,
+      "50%": 300.1,
+      "75%": 301.5,
+      "max": 304.5
+    },
+    "Process temperature [K]": {
+      "count": 10000.0,
+      "mean": 310.006,
+      "std": 1.484,
+      "min": 305.7,
+      "25%": 308.8,
+      "50%": 310.1,
+      "75%": 311.1,
+      "max": 313.8
+    },
+    "Rotational speed [rpm]": {
+      "count": 10000.0,
+      "mean": 1538.776,
+      "std": 179.284,
+      "min": 1168.0,
+      "25%": 1423.0,
+      "50%": 1503.0,
+      "75%": 1612.0,
+      "max": 2886.0
+    },
+    "Torque [Nm]": {
+      "count": 10000.0,
+      "mean": 39.987,
+      "std": 9.969,
+      "min": 3.8,
+      "25%": 33.2,
+      "50%": 40.1,
+      "75%": 46.8,
+      "max": 76.6
+    },
+    "Tool wear [min]": {
+      "count": 10000.0,
+      "mean": 107.951,
+      "std": 63.654,
+      "min": 0.0,
+      "25%": 53.0,
+      "50%": 108.0,
+      "75%": 162.0,
+      "max": 253.0
+    }
+  },
+  "mean_by_target": {
+    "normal_0": {
+      "Air temperature [K]": 299.974,
+      "Process temperature [K]": 309.996,
+      "Rotational speed [rpm]": 1540.26,
+      "Torque [Nm]": 39.63,
+      "Tool wear [min]": 106.694
+    },
+    "failure_1": {
+      "Air temperature [K]": 300.886,
+      "Process temperature [K]": 310.29,
+      "Rotational speed [rpm]": 1496.487,
+      "Torque [Nm]": 50.168,
+      "Tool wear [min]": 143.782
+    }
+  }
+}
